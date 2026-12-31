@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#07111f">
+  <title>A New Year Surprise</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=3">
+</head>
+<body>
+  <div class="stars" id="stars" aria-hidden="true"></div>
+  <div class="glow glow-one" aria-hidden="true"></div>
+  <div class="glow glow-two" aria-hidden="true"></div>
+  <canvas class="fireworks-canvas" id="fireworksCanvas" aria-hidden="true"></canvas>
+
+  <section class="opening" id="opening" aria-labelledby="openingTitle">
+    <p class="eyebrow">Just for you</p>
+    <div class="gift" aria-hidden="true">
+      <span class="gift-bow"></span>
+      <span class="gift-lid"></span>
+      <span class="gift-box"><i></i></span>
+    </div>
+    <h1 class="opening-title" id="openingTitle">Hey, Anamae.</h1>
+    <p class="opening-copy">I made a little something for you.<br>Ready to unwrap it?</p>
+    <button class="surprise-button unwrap-button" id="unwrapButton" type="button">
+      <span>Unwrap your surprise</span>
+      <span aria-hidden="true">✦</span>
+    </button>
+    <p class="opening-hint">Psst... this is from my heart.</p>
+  </section>
+
+  <main class="card is-hidden" id="surpriseCard" aria-hidden="true">
+    <div class="card-top">
+      <p class="eyebrow">A little midnight wish</p>
+      <span class="year-badge" id="yearBadge">2027</span>
+    </div>
+
+    <section class="hero">
+      <div class="firework" aria-hidden="true">
+        <span></span><span></span><span></span><span></span>
+        <i></i>
+      </div>
+
+      <h1><span class="headline-line">Happy New Year,</span><br><em>my love.</em></h1>
+      <p class="intro">
+        Thank you for filling my days with warmth, laughter, and a love
+        that feels like coming home.
+      </p>
+    </section>
+
+    <section class="countdown" aria-label="Countdown to New Year in Philippine Time">
+      <div class="count-box"><strong id="days">00</strong><span>Days</span></div>
+      <div class="count-box"><strong id="hours">00</strong><span>Hours</span></div>
+      <div class="count-box"><strong id="minutes">00</strong><span>Minutes</span></div>
+      <div class="count-box"><strong id="seconds">00</strong><span>Seconds</span></div>
+    </section>
+    <p class="timezone-label">Philippine Time · UTC+8</p>
+    <p class="countdown-message" id="countdownMessage" aria-live="polite" hidden>
+      The new year is here — make a wish!
+    </p>
+
+    <button class="surprise-button" id="surpriseButton" type="button">
+      <span>Read your little letter</span>
+      <span class="heart" aria-hidden="true">♥</span>
+    </button>
+
+    <section class="memory-lane" id="memoryLane" aria-labelledby="memoryTitle" hidden>
+      <p class="eyebrow">Our story, in little moments</p>
+      <h2 id="memoryTitle">Memory Lane</h2>
+      <p class="memory-intro">Every picture holds a piece of my favorite story: us.</p>
+      <div class="memory-grid" id="memoryGrid"></div>
+      <input class="add-photo-input" id="addPhotoInput" type="file" accept="image/*" multiple>
+      <label class="add-photo-button" for="addPhotoInput">
+        <span class="add-photo-icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" focusable="false">
+            <path d="M4 7.5h3l1.5-2h7l1.5 2h3A1.5 1.5 0 0 1 21.5 9v9A1.5 1.5 0 0 1 20 19.5H4A1.5 1.5 0 0 1 2.5 18V9A1.5 1.5 0 0 1 4 7.5Z"></path>
+            <circle cx="12" cy="13.5" r="3.5"></circle>
+          </svg>
+          <span class="add-photo-icon-plus">+</span>
+        </span>
+        <span class="add-photo-label">
+          <span class="add-photo-title">Add photos</span>
+        </span>
+        <span class="add-photo-spark" aria-hidden="true">✦</span>
+      </label>
+    </section>
+  </main>
+
+  <dialog class="wish-modal" id="wishModal">
+    <div class="modal-inner">
+      <button class="close-button" id="closeModal" type="button" aria-label="Close wish">×</button>
+      <div class="modal-firework" aria-hidden="true">✦</div>
+      <p class="modal-kicker">A little note from my heart</p>
+      <h2>My favorite part<br>is having you.</h2>
+      <p class="wish-copy">
+        Out of all the moments this year could bring, the ones I want most are
+        the ones I get to share with you. Thank you for being my comfort, my
+        favorite smile, and the person I want beside me for every new beginning.
+        Here's to more late-night talks, little adventures, and choosing each
+        other every day.
+      </p>
+      <p class="signature">Happy New Year, love. Forever yours, <span>♥</span></p>
+    </div>
+  </dialog>
+
+  <script src="script.js?v=5"></script>
+</body>
+</html>
